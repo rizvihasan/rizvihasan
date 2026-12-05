@@ -123,6 +123,6 @@ A MERN food-ordering app: browse the menu, fill a cart, place pickup orders.
 
 ## Let's talk
 
-Hiring for a frontend role, or building something interesting? Email me at [hasanmrizvi72@gmail.com](mailto:hasanmrizvi72@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/rizvihasan17).
+Hiring for an APM or fullstack role, or building something interesting? Email me at [hasanmrizvi72@gmail.com](mailto:hasanmrizvi72@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/rizvihasan17).
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0000ff&height=100&section=footer" width="100%" alt="" />
