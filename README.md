@@ -23,7 +23,7 @@
 
 ## About
 
-I'm a fullstack engineer in Mumbai. Outside work I build developer tools in the open, like **TokenRoute**, a self-hostable LLM gateway.
+I'm an APM and fullstack engineer based in Mumbai, India. Outside work I build developer tools in the open, like **TokenRoute**, a self-hostable LLM gateway.
 
 - Building: [TokenRoute](https://github.com/rizvihasan/tokenroute) and [Fintrx](https://github.com/rizvihasan/fintrx)
 - Care about: accessibility, performance, and interfaces that explain themselves
